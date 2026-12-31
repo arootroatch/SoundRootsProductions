@@ -1024,3 +1024,58 @@ footer ion-icon {
     left: 0;
     opacity: 0;
 }
+
+/* archived site: closed banner and deactivated forms */
+
+#closedBanner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1001;
+    padding: 10px 20px;
+    background-color: rgb(1, 0, 73);
+    border-top: 2px solid rgb(199, 199, 199);
+    color: white;
+    text-align: center;
+}
+
+/* keeps the end of each page clear of the fixed banner */
+body {
+    padding-bottom: 60px;
+}
+
+@media only screen and (max-width: 685px) {
+    #closedBanner {
+        font-size: 80%;
+    }
+    body {
+        padding-bottom: 115px;
+    }
+}
+
+.formNotice {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    color: white;
+    text-align: center;
+}
+
+.closedForm {
+    border: none;
+    min-width: 0;
+    margin: 0;
+}
+
+.closedForm .form-control,
+.closedForm textarea,
+.closedForm input,
+.closedForm .btn {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.closedForm .btn:hover {
+    box-shadow: 0px 0px 5px 3px #0300b1;
+    color: rgb(199, 199, 199);
+}

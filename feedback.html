@@ -22,6 +22,9 @@
     
 </head>
 <body>
+    <div id="closedBanner" role="note">
+        <p>Sound Roots Productions is no longer in operation. This site remains online as an archive.</p>
+    </div>
     <nav id="sideNav">
         <button onclick="closeNav()"><ion-icon name="close-outline"></ion-icon></button>
         <ul>
@@ -52,6 +55,7 @@
     <main id="main">
         <button id="menuBtn" class="btn" onclick="openNav()">Menu</button>
         <h1 id="jobsHeading">We want to hear<br>from you!</h1>
+        <p class="formNotice">We are no longer collecting feedback, and these forms are no longer active.</p>
         <section id="buttonSection">
             <div class="row">
                 <p>During the show, we strive to make sure there's no nasty feedback squealing through the speakers. After the show, we rely on your feedback to ensure we're the best we can be. We want to do everything we can to provide the best experience possible, and your input keeps our quality high. Please tell us about your experience below. All fields are required unless otherwise stated.</p>
@@ -71,7 +75,8 @@
             </div>
         </section>
         <section id="nashvilleForm" class="hidden">
-            <form name="feedback" data-netlify="true" netlify-honeypot="bot-field" id="feedback" method="post">
+            <form name="feedback" id="feedback">
+                <fieldset class="closedForm" disabled>
                 <div class="form-group">
                     <label id="name-label" for="band-name">B<span class="smallCaps">and name</span></label>
                     <input type="text" id="band-name" name="band-name" class="form-control" placeholder="Chris Young" required>
@@ -273,10 +278,12 @@
                         Submit
                     </button> 
                 </div>
+                </fieldset>
             </form>
         </section>
         <section id="memphisForm" class="hidden">
-            <form name="feedback" data-netlify="true" netlify-honeypot="bot-field" id="feedback" method="post">
+            <form name="feedback" id="feedback">
+                <fieldset class="closedForm" disabled>
                 <div class="form-group">
                     <label id="name-label" for="band-name">B<span class="smallCaps">and name</span></label>
                     <input type="text" id="band-name" name="band-name" class="form-control" placeholder="Chris Young" required>
@@ -451,10 +458,12 @@
                         Submit
                     </button> 
                 </div>
+                </fieldset>
             </form>
         </section>
         <section id="bhamForm" class="hidden">
-            <form name="feedback" data-netlify="true" netlify-honeypot="bot-field" id="feedback" method="post">
+            <form name="feedback" id="feedback">
+                <fieldset class="closedForm" disabled>
                 <div class="form-group">
                     <label id="name-label" for="band-name">B<span class="smallCaps">and name</span></label>
                     <input type="text" id="band-name" name="band-name" class="form-control" placeholder="Chris Young" required>
@@ -629,6 +638,7 @@
                         Submit
                     </button> 
                 </div>
+                </fieldset>
             </form>
         </section>
     </main>

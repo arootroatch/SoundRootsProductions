@@ -1,6 +1,8 @@
 # Sound Roots Productions
 
-This is the active continuous-integration repository for the multi-page website for Sound Roots Productions, the production company for which I am the sole proprietor. Sound Roots Productions provides all live event production needs for 5 locations in 4 cities across Tennessee and Alabama. The site includes:
+> **Sound Roots Productions is no longer in operation.** The site stays online as an archive, and its forms are deactivated.
+
+This is the repository for the multi-page website for Sound Roots Productions, the production company for which I am the sole proprietor. Sound Roots Productions provides all live event production needs for 5 locations in 4 cities across Tennessee and Alabama. The site includes:
 
 - Scroll-based transitions between sections that give the illusion that the page is not moving
 - A custom scrollbar that looks like a fader on an audio console
@@ -36,7 +38,7 @@ This site was built entirely in HTML, CSS, and Vanilla JS. No pre-processors or 
 
 ### Hosting
 
-This site is hosted on Netlify and uses Netlify form handling.
+This site is hosted on Netlify. It used Netlify form handling until the forms were deactivated.
 
 ### Redirects to subdomain
 

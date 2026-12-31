@@ -22,6 +22,9 @@
     
 </head>
 <body>
+    <div id="closedBanner" role="note">
+        <p>Sound Roots Productions is no longer in operation. This site remains online as an archive.</p>
+    </div>
     <nav id="sideNav">
         <button onclick="closeNav()"><ion-icon name="close-outline"></ion-icon></button>
         <ul>
@@ -53,6 +56,7 @@
     <main id="main">
         <button id="menuBtn" class="btn" onclick="openNav()">Menu</button>
         <h1 id="jobsHeading">Join the Sound Roots <br> Productions team</h1>
+        <p class="formNotice">We are no longer hiring, and these forms are no longer active.</p>
         <div class="row" id="buttonRow">
             <button class="btn" id="back" onclick="backButton()">&#8592;Back </button>
         </div>
@@ -88,7 +92,8 @@
         <!-- NASHVILLE  -->
 
         <section id="resumeForm" class="hidden">
-            <form name="resume" data-netlify="true" netlify-honeypot="bot-field" method="post">
+            <form name="resume">
+                <fieldset class="closedForm" disabled>
                 <div class="form-group">
                     <label for="name1">N<span class="smallCaps">ame</span></label>
                     <input type="text" id="name1" name="name" class="form-control" placeholder="Please enter your name" required>
@@ -131,10 +136,12 @@
                         Submit
                     </button> 
                 </div>
+                </fieldset>
             </form>
         </section>
         <section id="applicationSection" class="hidden">
-            <form name="application" data-netlify="true" netlify-honeypot="bot-field" id="application1" method="post">
+            <form name="application" id="application1">
+                <fieldset class="closedForm" disabled>
                 <div class="form-group">
                     <label for="name2">N<span class="smallCaps">ame</span></label>
                     <input type="text" id="name2" name="name" class="form-control" placeholder="Please enter your name" required>
@@ -187,13 +194,15 @@
                         Submit
                     </button> 
                 </div>
+                </fieldset>
             </form>
         </section>
 
         <!-- MEMPHIS -->
 
         <section id="resumeFormMemphis" class="hidden">
-            <form name="resumeMemphis" data-netlify="true" netlify-honeypot="bot-field" id="resumeMemphis" method="post">
+            <form name="resumeMemphis" id="resumeMemphis">
+                <fieldset class="closedForm" disabled>
                 <div class="form-group">
                     <label for="name3">N<span class="smallCaps">ame</span></label>
                     <input type="text" id="name3" name="name" class="form-control" placeholder="Please enter your name" required>
@@ -228,10 +237,12 @@
                         Submit
                     </button> 
                 </div>
+                </fieldset>
             </form>
         </section>
         <section id="applicationSectionMemphis" class="hidden">
-            <form name="applicationMemphis" data-netlify="true" netlify-honeypot="bot-field" id="applicationMemphis" method="post">
+            <form name="applicationMemphis" id="applicationMemphis">
+                <fieldset class="closedForm" disabled>
                 <div class="form-group">
                     <label for="name4">N<span class="smallCaps">ame</span></label>
                     <input type="text" id="name4" name="name" class="form-control" placeholder="Please enter your name" required>
@@ -276,13 +287,15 @@
                         Submit
                     </button> 
                 </div>
+                </fieldset>
             </form>
         </section>
 
          <!-- BHAM -->
 
          <section id="resumeFormBham" class="hidden">
-            <form name="resumeBham" data-netlify="true" netlify-honeypot="bot-field" id="resumeBham" method="post">
+            <form name="resumeBham" id="resumeBham">
+                <fieldset class="closedForm" disabled>
                 <div class="form-group">
                     <label for="name5">N<span class="smallCaps">ame</span></label>
                     <input type="text" id="name5" name="name" class="form-control" placeholder="Please enter your name" required>
@@ -317,10 +330,12 @@
                         Submit
                     </button> 
                 </div>
+                </fieldset>
             </form>
         </section>
         <section id="applicationSectionBham" class="hidden">
-            <form name="applicationBham" data-netlify="true" netlify-honeypot="bot-field" id="applicationBham" method="post">
+            <form name="applicationBham" id="applicationBham">
+                <fieldset class="closedForm" disabled>
                 <div class="form-group">
                     <label for="name6">N<span class="smallCaps">ame</span></label>
                     <input type="text" id="name6" name="name" class="form-control" placeholder="Please enter your name" required>
@@ -365,6 +380,7 @@
                         Submit
                     </button> 
                 </div>
+                </fieldset>
             </form>
         </section>
 
